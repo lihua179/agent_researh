@@ -1,4 +1,4 @@
-# agent_research
+# agent_research / agent智能体长期记忆机制的思考与工程
 用于讨论，思考关于智能体的内容，通往agi之路
 
 agent智能体长期记忆机制的思考与工程
